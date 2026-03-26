@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>myproject & Kafae Oon Jai Café</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo-link">
+                <i class="fa-solid fa-mug-hot"></i>
+                <span >Kafae Oon Jai</span>
+            </a>
+            <nav class="main-menu">
+                <a href="#menu">Menu</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#booking">Reserve</a>
+            </nav>
+            <button class="btn-nav-book" onclick="scrollToSection('booking')">Book Now</button>
+        </div>
+    </header>
+
+    <section class="hero-parallax">
+        <div class="hero-content">
+            <span class="sub-title">KAFAE OON JAI.</span>
+            <h1>Chasing golden hour vibes? <br> <span class="italic">Our doors are open for your warmest moments.</span></h1>
+            <p>กำลังตามหาบรรยากาศช่วงแสงสีทองอยู่ใช่ไหม? <span class="italic">ประตูของเราเปิดรอรับช่วงเวลาที่อบอุ่นที่สุดของคุณเสมอ</span></p>
+            <button class="btn-primary" onclick="scrollToSection('menu')">Explore Menu</button>
+        </div>
+    </section>
+
+    <section id="menu" class="menu-section fade-in">
+        <div class="container">
+            <h2 class="section-title">Experience Our Flavors</h2>
+            <p class="section-subtitle">คัดสรรวัตถุดิบพรีเมียม เพื่อช่วงเวลาที่ดีที่สุดของคุณ</p>
+
+            <div class="menu-grid">
+                <div class="menu-category">
+                    <h3 class="category-title"><i class="fa-solid fa-mug-hot"></i> Crafted Drinks</h3>
+                    <ul class="menu-list">
+                        <li class="menu-item best-seller">
+                            <div class="item-info">
+                                <div class="item-header">
+                                    <span class="item-name">Dirty Coffee</span>
+                                    <span class="tag seller-tag">Best Seller</span>
+                                </div>
+                                <p class="item-desc">กาแฟนมแยกชั้น นมเย็นจัดท็อปด้วยเอสเพรสโซ่ช็อตเข้มข้นสูตรพิเศษ</p>
+                            </div>
+                            <span class="price">120.-</span>
+                        </li>
+                        <li class="menu-item must-try">
+                            <div class="item-info">
+                                <div class="item-header">
+                                    <span class="item-name">Yuzu Sparkling Soda</span>
+                                    <span class="tag try-tag">Must Try</span>
+                                </div>
+                                <p class="item-desc">ส้มยูซุแท้จากญี่ปุ่น ผสมโซดาซ่าสดชื่น ดับร้อนได้ดีเยี่ยม</p>
+                            </div>
+                            <span class="price">110.-</span>
+                        </li>
+                        <li class="menu-item">
+                            <div class="item-info">
+                                <div class="item-name">Matcha Latte</div>
+                                <p class="item-desc">มัทฉะเกรดพิธีการนำเข้าจากอุจิ รสชาติละมุนกลมกล่อม</p>
+                            </div>
+                            <span class="price">135.-</span>
+                        </li>
+                        <li class="menu-item">
+                            <div class="item-info">
+                                <div class="item-name">Iced Americano</div>
+                                <p class="item-desc">เมล็ดคั่วกลางโทนถั่วและช็อกโกแลต ดื่มง่ายได้ทุกวัน</p>
+                            </div>
+                            <span class="price">95.-</span>
+                        </li>
+                        <li class="menu-item">
+                            <div class="item-info">
+                                <div class="item-name">Caramel Macchiato</div>
+                                <p class="item-desc">ความหวานละมุนจากซอสคาราเมลโฮมเมดและนมสดแท้</p>
+                            </div>
+                            <span class="price">145.-</span>
+                        </li>
+                        <li class="menu-item">
+                            <div class="item-info">
+                                <div class="item-name">Earl Grey Lemon Tea</div>
+                                <p class="item-desc">ชาเอิร์ลเกรย์หอมกรุ่น ตัดรสเปรี้ยวด้วยเลมอนสด</p>
+                            </div>
+                            <span class="price">105.-</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="menu-category">
+                    <h3 class="category-title"><i class="fa-solid fa-utensils"></i> Homemade Bites</h3>
+                    <ul class="menu-list">
+                        <li class="menu-item best-seller">
+                            <div class="item-info">
+                                <div class="item-header">
+                                    <span class="item-name">Classic Butter Croissant</span>
+                                    <span class="tag seller-tag">Best Seller</span>
+                                </div>
+                                <p class="item-desc">ครัวซองต์เนยแท้จากฝรั่งเศส อบใหม่ทุกเช้า กรอบนอกนุ่มใน</p>
+                            </div>
+                            <span class="price">85.-</span>
+                        </li>
+                        <li class="menu-item must-try">
+                            <div class="item-info">
+                                <div class="item-header">
+                                    <span class="item-name">Spaghetti Carbonara</span>
+                                    <span class="tag try-tag">Must Try</span>
+                                </div>
+                                <p class="item-desc">สูตรอิตาเลียนแท้ ใช้ชีสพาร์เมซานและเบคอนกรอบคัดเกรด</p>
+                            </div>
+                            <span class="price">285.-</span>
+                        </li>
+                        <li class="menu-item">
+                            <div class="item-info">
+                                <div class="item-name">Smoked Salmon Bagel</div>
+                                <p class="item-desc">เบเกิลหนึบนุ่ม ทาครีมชีสหนาๆ พร้อมสโมคแซลมอนเกรดเอ</p>
+                            </div>
+                            <span class="price">240.-</span>
+                        </li>
+                        <li class="menu-item">
+                            <div class="item-info">
+                                <div class="item-name">Avocado Toast with Egg</div>
+                                <p class="item-desc">ขนมปังธัญพืชท็อปด้วยอะโวคาโดสดและไข่ดาวน้ำ</p>
+                            </div>
+                            <span class="price">220.-</span>
+                        </li>
+                        <li class="menu-item">
+                            <div class="item-info">
+                                <div class="item-name">Beef Burger Homemade</div>
+                                <p class="item-desc">เนื้อวัวแองกัสบดเอง ย่างความสุกกำลังดี เสิร์ฟพร้อมเฟรนช์ฟรายส์</p>
+                            </div>
+                            <span class="price">350.-</span>
+                        </li>
+                        <li class="menu-item">
+                            <div class="item-info">
+                                <div class="item-name">Truffle Mushroom Soup</div>
+                                <p class="item-desc">ซุปเห็ดเข้มข้น หอมกลิ่นทรัฟเฟิล เสิร์ฟคู่ขนมปังกระเทียม</p>
+                            </div>
+                            <span class="price">190.-</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery-section fade-in">
+        <h2 class="section-title">Our Cozy Space</h2>
+        <div class="gallery-grid-masonry">
+            <div class="gallery-item large"><img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?q=80&w=800&auto=format&fit=crop"></div>
+            <div class="gallery-item tall"><img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?q=80&w=600"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=500"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?q=80&w=500"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1534778101976-62847782c213?q=80&w=500"></div>
+            <div class="gallery-item large-tall"><img src="https://images.unsplash.com/photo-1581602737609-b6b8b08383e5?q=80&w=600"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=500"></div>
+            <div class="gallery-item tall"><img src="https://images.unsplash.com/photo-1507133750040-4a8f57021571?q=80&w=600"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=500"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?q=80&w=500"></div>
+            <div class="gallery-item large"><img src="https://images.unsplash.com/photo-1525193612562-0ec53b0e5d7c?q=80&w=800"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1514432324609-8800877a4b00?q=80&w=500"></div>
+        </div>
+    </section>
+
+<section id="reviews" class="reviews-section fade-in">
+    <div class="container">
+        <h2 class="section-title">Share Your Experience</h2>
+        <p class="section-subtitle">ส่งต่อความประทับใจของคุณผ่านโปสการ์ดรีวิวถึงเรา</p>
+
+        <div class="reviews-grid-layout">
+            <div class="review-form-container postcard-form">
+                <form id="reviewForm" class="letter-form">
+                    <div class="letter-header">
+                        <h3><i class="fa-solid fa-envelope-open-text"></i> Postcard to Us</h3>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Your Name</label>
+                        <input type="text" id="revName" class="kraft-paper" placeholder="ระบุชื่อของคุณ" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>How many stars?</label>
+                        <div class="star-rating-wrapper">
+                            <span class="star-item" data-value="5">★</span>
+                            <span class="star-item" data-value="4">★</span>
+                            <span class="star-item" data-value="3">★</span>
+                            <span class="star-item" data-value="2">★</span>
+                            <span class="star-item" data-value="1">★</span>
+                        </div>
+                        <input type="hidden" id="revStarHidden" value="5">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Your Message</label>
+                        <textarea id="revMessage" class="kraft-paper" rows="4" placeholder="เขียนความประทับใจ..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-review-premium">Send My Postcard</button>
+                </form>
+            </div>
+
+            <div class="reviews-display" id="reviewList">
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Dirty Coffee ที่นี่คือที่สุด! บรรยากาศดีมากครับ"</p>
+                    <span class="customer">- คุณกิตติ</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section id="booking" class="booking-section fade-in">
+        <div class="booking-card">
+            <div class="booking-badge">Private Reservation</div>
+            <h2>Reserve a Table</h2>
+            <form id="reservationForm" class="styled-form">
+                <div class="form-group">
+                    <label>ชื่อผู้จอง</label>
+                    <input type="text" placeholder="ระบุชื่อของคุณ" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>จำนวนท่าน</label>
+                        <input type="number" min="1" max="10" required>
+                    </div>
+                    <div class="form-group">
+                        <label>เบอร์โทรศัพท์</label>
+                        <input type="tel" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>วันที่</label>
+                        <input type="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label>เวลา</label>
+                        <input type="time" required>
+                    </div>
+                </div>
+                <button type="submit" class="btn-submit-premium">Confirm My Table</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div>
+                <span class="logo">Kafae Oon Jai</span>
+                <p>Feel like home, taste like heaven.</p>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <p>มหาวิทยาลัยศรีปทุม</p>
+            </div>
+        </div>
+        <div class="copyright">-68064580 สุธิดา สุนทรรักษ์ -68089030นาย กมลภพ เเตงพลอย -68015741 นางสาวชนิตา สิงหน -68041027นายชยากร แสงจันทร์ -68086422นายสุภัทรชัย กลางเหล้า </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
